@@ -1,0 +1,8 @@
+name: edge_dart_deep_link_router
+description: Zero-dependency URI path-parameter matcher and query sanitizer for Flutter apps.
+version: 1.0.0
+homepage: https://tools.elnemer-ai.com/dev/
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dev_dependencies:
+  test: ^1.24.0
